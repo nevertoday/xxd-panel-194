@@ -1,0 +1,84 @@
+{
+  "skill_description": "XXD Panel 194｜Bright Axonometric Site-base Model: cuts a flat site base — square, rectangular, an irregular slice or a section — and grows the photo's subject and a few essential surroundings out of it as simplified massing blocks in an even axonometric view, showing volume, levels, paths and terrain without vanishing-point perspective; people, animals, objects and vehicles become conceptual volume models on a miniature site. The palette lifts the brightest colours of the photo — clear sky blue, lake teal, fresh green, warm yellow, coral orange, peach pink — over plenty of clean warm white, and minimal titles and small notes run along the base edge or the axonometric axes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-194 or asks for axonometric, massing-diagram or site-model illustrations from a photo.",
+  "short_description": "明快基座轴测体量：把照片主体做成从一块平面基座上长出来的等轴测体块模型，配色明亮",
+  "zh-CN": {
+    "name": "明快基座轴测体量",
+    "tagline": "把照片主体做成从一块平面基座上长出来的等轴测体块模型，配色明亮。",
+    "look": "先切出一块平面基座，可以是方形、矩形、不规则切片或剖面，再让主体和少量必要环境从基座上长出来。主体被简化成体块，用均衡的等轴测视角呈现体量、层级、路径和地形，没有近大远小；人物、动物、器物和交通工具也会变成放在微型场地上的概念体量模型。颜色挑照片里最明亮的色相，如天空蓝、湖水青、嫩绿、暖黄、珊瑚橙、桃粉，配大量纯净暖白。极简标题和小注释沿基座边缘或轴测方向排布，像建筑作品集里的标注。",
+    "traits": ["平面基座", "等轴测体量", "图解模型", "明快色彩", "大片留白"],
+    "good": [
+      "建筑、街区和园林：一栋房子、一个广场、一座庭院、一段河岸",
+      "空间关系明确的场景：操场、码头、台阶、桥",
+      "体量简单的物件或交通工具：一辆车、一条船、一个书架"
+    ],
+    "poor": [
+      "靠表情和神态取胜的人像特写",
+      "没有明确体块的主体：云、雾、海浪、烟花",
+      "想要写实效果图、复杂材质、强光影、游戏 3D 感或灰暗复古色调的需求"
+    ]
+  },
+  "en": {
+    "name": "Bright Axonometric Site-base Model",
+    "tagline": "Turns a photo's subject into a bright axonometric block model growing out of a flat site base.",
+    "look": "First a flat site base is cut out, square, rectangular, an irregular slice or a section, and then the subject and a few essential surroundings grow up from it. The subject is simplified into blocks and shown in an even axonometric view that reveals volume, levels, paths and terrain, with no vanishing-point perspective; people, animals, objects and vehicles also become conceptual volume models standing on a miniature site. Colours are the brightest hues in the photo, such as sky blue, lake teal, fresh green, warm yellow, coral orange and peach pink, set against plenty of clean warm white. Minimal titles and small notes run along the edge of the base or the axonometric axes, like labels in an architecture portfolio.",
+    "traits": ["Flat site base", "Axonometric massing", "Diagram model", "Bright colour", "Wide whitespace"],
+    "good": [
+      "Buildings, blocks and gardens: a house, a square, a courtyard, a stretch of riverbank",
+      "Scenes with clear spatial relationships: a playground, a pier, a flight of steps, a bridge",
+      "Objects or vehicles with simple volumes: a car, a boat, a bookcase"
+    ],
+    "poor": [
+      "Close-up portraits that depend on expression and mood",
+      "Subjects with no clear volume: clouds, fog, waves, fireworks",
+      "Requests for realistic renderings, complex materials, strong lighting, a video-game 3D look or dim vintage tones"
+    ]
+  },
+  "ja": {
+    "name": "明るい敷地台座の軸測模型",
+    "tagline": "写真の主役を、平らな敷地台座から立ち上がる明るい色の軸測ブロック模型にします。",
+    "look": "まず平らな敷地台座を切り出します。正方形、長方形、不規則な切片、断面のいずれかです。そこから主役と必要最小限の周囲を立ち上げます。主役はブロックに簡略化され、遠近の縮みのない均整のとれた軸測図で、ボリューム、階層、道筋、地形を見せます。人物、動物、道具、乗り物も、小さな敷地に置かれた概念的なボリューム模型になります。色は写真の中でいちばん明るい色相、たとえば空色、湖の青緑、若葉色、暖かな黄、コーラルオレンジ、ピーチピンクを選び、澄んだ温かな白をたっぷり合わせます。ごく簡潔な見出しと小さな注記を台座の縁や軸測の方向に沿って並べ、建築ポートフォリオの注釈のように見せます。",
+    "traits": ["平らな敷地台座", "軸測ボリューム", "図解模型", "明るい色", "広い余白"],
+    "good": [
+      "建物、街区、庭園：一軒の家、広場、中庭、川岸の一角",
+      "空間の関係がはっきりした場面：校庭、桟橋、階段、橋",
+      "ボリュームがシンプルな物や乗り物：車、船、本棚"
+    ],
+    "poor": [
+      "表情や雰囲気が見どころの人物のアップ",
+      "はっきりした塊のない主役：雲、霧、波、花火",
+      "写実的なパース、複雑な素材、強い陰影、ゲーム風の 3D、くすんだレトロな色調を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "밝은 대지 받침 축측 모형",
+    "tagline": "사진의 주인공을 평평한 대지 받침에서 솟아오른 밝은 색의 축측 블록 모형으로 만듭니다.",
+    "look": "먼저 평평한 대지 받침을 잘라 냅니다. 정사각형, 직사각형, 불규칙한 조각, 단면 중 하나입니다. 그 위로 주인공과 꼭 필요한 주변만 솟아오릅니다. 주인공은 블록으로 단순화되어 원근 축소가 없는 균형 잡힌 축측 시점으로 부피, 층위, 동선, 지형을 보여 주고, 사람, 동물, 물건, 탈것도 작은 대지 위에 놓인 개념적 부피 모형이 됩니다. 색은 사진에서 가장 밝은 색상, 예를 들어 하늘색, 호수 청록, 연두, 따뜻한 노랑, 코랄 오렌지, 복숭아 분홍을 골라 맑고 따뜻한 흰색과 넉넉히 맞춥니다. 아주 간결한 제목과 작은 주석은 받침 가장자리나 축측 방향을 따라 놓여 건축 포트폴리오의 표기처럼 보입니다.",
+    "traits": ["평평한 대지 받침", "축측 매스", "도해 모형", "밝은 색", "넓은 여백"],
+    "good": [
+      "건물, 블록, 정원: 집 한 채, 광장, 안뜰, 강변 한 구간",
+      "공간 관계가 분명한 장면: 운동장, 부두, 계단, 다리",
+      "부피가 단순한 물건이나 탈것: 자동차, 배, 책장"
+    ],
+    "poor": [
+      "표정과 분위기가 핵심인 인물 클로즈업",
+      "뚜렷한 덩어리가 없는 주인공: 구름, 안개, 파도, 불꽃놀이",
+      "사실적인 렌더링, 복잡한 재질, 강한 명암, 게임 같은 3D, 칙칙한 레트로 색조를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "نموذج محوري مشرق على قاعدة موقع",
+    "tagline": "يحوّل عنصر الصورة إلى نموذج كتلي محوري زاهي الألوان ينمو من قاعدة موقع مسطحة.",
+    "look": "تُقتطع أولاً قاعدة موقع مسطحة، مربعة أو مستطيلة أو شريحة غير منتظمة أو مقطع، ثم ينمو منها العنصر وقليل من محيطه الضروري. يُبسَّط العنصر إلى كتل ويُعرض بمنظور محوري متوازن يكشف الحجم والمستويات والمسارات والتضاريس، من دون تصغير المنظور الخطي؛ ويصبح الناس والحيوانات والأدوات والمركبات أيضاً نماذج حجمية مفاهيمية فوق موقع مصغر. الألوان أزهى ما في الصورة من درجات، مثل الأزرق السماوي وفيروزي البحيرة والأخضر الغض والأصفر الدافئ والبرتقالي المرجاني والوردي الخوخي، مع مساحات كثيرة من الأبيض الدافئ النقي. تمتد عناوين موجزة جداً وملاحظات صغيرة على حافة القاعدة أو على المحاور، كتسميات ملف أعمال معماري.",
+    "traits": ["قاعدة موقع مسطحة", "كتل محورية", "نموذج توضيحي", "ألوان زاهية", "فراغ واسع"],
+    "good": [
+      "المباني والأحياء والحدائق: بيت، ساحة، فناء، جزء من ضفة نهر",
+      "مشاهد ذات علاقات مكانية واضحة: ملعب، رصيف بحري، درج، جسر",
+      "أشياء أو مركبات ذات أحجام بسيطة: سيارة، قارب، خزانة كتب"
+    ],
+    "poor": [
+      "الصور الشخصية القريبة التي تعتمد على التعبير والمزاج",
+      "عناصر بلا كتلة واضحة: الغيوم، الضباب، الأمواج، الألعاب النارية",
+      "طلب تصيير واقعي أو خامات معقدة أو إضاءة قوية أو مظهر ألعاب ثلاثي الأبعاد أو درجات عتيقة باهتة"
+    ]
+  }
+}
