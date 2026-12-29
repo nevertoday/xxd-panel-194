@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 194"
   short_description: "方形厚边切块·等轴测视角·微缩八音盒：把照片主体做成从一块平面基座上长出来的等轴测体块模型，配色明亮"
-  default_prompt: "Use $xxd-panel-194 to turn my photo into Bright Axonometric Site-base Model artwork."
+  default_prompt: "Use $xxd-panel-194 to turn my photo into Thick Square Slab artwork."

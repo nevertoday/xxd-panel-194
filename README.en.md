@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 194｜Bright Axonometric Site-base Model
+# XXD Panel 194｜Thick Square Slab · Isometric View · Miniature Music Box
 
 **Turns a photo's subject into a bright axonometric block model growing out of a flat site base.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A room, a train carriage and a grassy seaside slope each sit on a square platform seen at an angle. The platforms float on a warm white background, with short English lines arranged around them.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="Still recognisable in miniature"><br><strong>Still recognisable in miniature</strong><br>In the train scene, the person's red-and-black checked scarf is tiny, but the checks are still clear. The close-up is reworked as a small section of train seating. The scarf pattern and the pose, with their head turned towards the window, are still there, so the person remains recognisable from a new angle.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="A sun beyond the cut edge"><br><strong>A sun beyond the cut edge</strong><br>In the seaside hillside scene labelled “Still Here”, a thick beige cut edge slices the grassy slope and bay into a square block. The orange-yellow sun floats just beyond the edge. Its golden reflection runs in along the cut edge of the water, joining the suspended sun to the sea.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The prompt uses “planar base” to ask for a clearly cut slice of ground first. Houses and people rise from it, giving the edges a clean finish. Add it and pair it with an isometric view to create a model-like scene.
+
+Copy this line:
+
+> 3D isometric miniature diagram; first create a clearly cut planar base, with the main subject and a few environmental details growing up from it; leave lots of clean warm white space, with a minimal title and short lines arranged along the edges.
+
+**When to use it:** For photos of a room corner, a train seat, or a grassy hillside by the sea: when the person is slightly separated from the surroundings, they look good cut into a block.
+
+**Formerly:** Bright Axonometric Site-base Model<br>**Keywords:** Flat site base · Axonometric massing · Diagram model · Bright colour · Wide whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 194 prompt.
 
-- **What it looks like:** First a flat site base is cut out, square, rectangular, an irregular slice or a section, and then the subject and a few essential surroundings grow up from it. The subject is simplified into blocks and shown in an even axonometric view that reveals volume, levels, paths and terrain, with no vanishing-point perspective; people, animals, objects and vehicles also become conceptual volume models standing on a miniature site. Colours are the brightest hues in the photo, such as sky blue, lake teal, fresh green, warm yellow, coral orange and peach pink, set against plenty of clean warm white. Minimal titles and small notes run along the edge of the base or the axonometric axes, like labels in an architecture portfolio.
-- **Keywords:** Flat site base · Axonometric massing · Diagram model · Bright colour · Wide whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

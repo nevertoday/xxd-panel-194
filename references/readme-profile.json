@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 194｜Bright Axonometric Site-base Model: cuts a flat site base — square, rectangular, an irregular slice or a section — and grows the photo's subject and a few essential surroundings out of it as simplified massing blocks in an even axonometric view, showing volume, levels, paths and terrain without vanishing-point perspective; people, animals, objects and vehicles become conceptual volume models on a miniature site. The palette lifts the brightest colours of the photo — clear sky blue, lake teal, fresh green, warm yellow, coral orange, peach pink — over plenty of clean warm white, and minimal titles and small notes run along the base edge or the axonometric axes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-194 or asks for axonometric, massing-diagram or site-model illustrations from a photo.",
+  "skill_description": "XXD Panel 194｜Thick Square Slab · Isometric View · Miniature Music Box: cuts a flat site base — square, rectangular, an irregular slice or a section — and grows the photo's subject and a few essential surroundings out of it as simplified massing blocks in an even axonometric view, showing volume, levels, paths and terrain without vanishing-point perspective; people, animals, objects and vehicles become conceptual volume models on a miniature site. The palette lifts the brightest colours of the photo — clear sky blue, lake teal, fresh green, warm yellow, coral orange, peach pink — over plenty of clean warm white, and minimal titles and small notes run along the base edge or the axonometric axes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-194 or asks for axonometric, massing-diagram or site-model illustrations from a photo.",
   "short_description": "方形厚边切块·等轴测视角·微缩八音盒：把照片主体做成从一块平面基座上长出来的等轴测体块模型，配色明亮",
   "zh-CN": {
     "name": "方形厚边切块·等轴测视角·微缩八音盒",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Bright Axonometric Site-base Model",
+    "name": "Thick Square Slab · Isometric View · Miniature Music Box",
+    "old_name": "Bright Axonometric Site-base Model",
+    "open": "A room, a train carriage and a grassy seaside slope each sit on a square platform seen at an angle. The platforms float on a warm white background, with short English lines arranged around them.",
+    "points": [
+      {
+        "title": "Still recognisable in miniature",
+        "text": "In the train scene, the person's red-and-black checked scarf is tiny, but the checks are still clear. The close-up is reworked as a small section of train seating. The scarf pattern and the pose, with their head turned towards the window, are still there, so the person remains recognisable from a new angle.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "A sun beyond the cut edge",
+        "text": "In the seaside hillside scene labelled “Still Here”, a thick beige cut edge slices the grassy slope and bay into a square block. The orange-yellow sun floats just beyond the edge. Its golden reflection runs in along the cut edge of the water, joining the suspended sun to the sea.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "The prompt uses “planar base” to ask for a clearly cut slice of ground first. Houses and people rise from it, giving the edges a clean finish. Add it and pair it with an isometric view to create a model-like scene.",
+    "trick_prompt": "3D isometric miniature diagram; first create a clearly cut planar base, with the main subject and a few environmental details growing up from it; leave lots of clean warm white space, with a minimal title and short lines arranged along the edges.",
+    "when": "For photos of a room corner, a train seat, or a grassy hillside by the sea: when the person is slightly separated from the surroundings, they look good cut into a block.",
     "tagline": "Turns a photo's subject into a bright axonometric block model growing out of a flat site base.",
     "look": "First a flat site base is cut out, square, rectangular, an irregular slice or a section, and then the subject and a few essential surroundings grow up from it. The subject is simplified into blocks and shown in an even axonometric view that reveals volume, levels, paths and terrain, with no vanishing-point perspective; people, animals, objects and vehicles also become conceptual volume models standing on a miniature site. Colours are the brightest hues in the photo, such as sky blue, lake teal, fresh green, warm yellow, coral orange and peach pink, set against plenty of clean warm white. Minimal titles and small notes run along the edge of the base or the axonometric axes, like labels in an architecture portfolio.",
     "traits": ["Flat site base", "Axonometric massing", "Diagram model", "Bright colour", "Wide whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "明るい敷地台座の軸測模型",
-    "tagline": "写真の主役を、平らな敷地台座から立ち上がる明るい色の軸測ブロック模型にします。",
+    "name": "四角い厚切り台・アイソメトリック・ミニチュアオルゴール",
+    "old_name": "明るい敷地台座の軸測模型",
+    "open": "部屋、電車、海辺の草地。どれも斜めに置いた四角い台座に載っています。台座は暖かみのある白い背景に浮かび、その周囲に英語の短い文が並びます。",
+    "points": [
+      {
+        "title": "小さくても見分けられる",
+        "text": "電車の絵では、人物の赤と黒のチェック柄のマフラーは小さいのに、格子がくっきり描かれています。近くから撮った場面は、車両の座席ひと区画に広げられています。マフラーの柄と、窓の外を見る横顔が残っているので、視点が変わっても同じ人だとわかります。",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "切り口の外に浮かぶ太陽",
+        "text": "「Still Here」と書かれた海辺の草地の絵では、厚みのあるベージュの切り口が草地と湾を四角く切り取っています。橙色の太陽は、切り出された地形の縁の外にふわりと浮かんでいます。金色の光が海面の切り口に沿って伸び、浮かぶ太陽と海をつないでいます。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "プロンプトにある「平面の台座」は、まず地面のひと区画を切り出す指示です。家や人がその上から生えてくるように描かれ、境界がすっきりします。これにアイソメトリックを組み合わせると、模型のように切り出せます。",
+    "trick_prompt": "3Dアイソメトリックのミニチュア図解。輪郭のはっきりした平面の台座を先に作り、主役と少量の環境要素をその上に立ち上げる。暖かみのある白のすっきりした余白をたっぷり残し、縁にミニマルなタイトルと短い文を並べる。",
+    "when": "部屋の片隅、車内の座席、山や海辺の草地のような写真に。人と周囲の景色が少し離れていると、厚みのある四角い台座に切り取ったときに映えます。",
+    "tagline": "写真の主役を、平らな台座から立ち上がるアイソメトリックな立体模型に仕立てます。色使いは明るく。",
     "look": "まず平らな敷地台座を切り出します。正方形、長方形、不規則な切片、断面のいずれかです。そこから主役と必要最小限の周囲を立ち上げます。主役はブロックに簡略化され、遠近の縮みのない均整のとれた軸測図で、ボリューム、階層、道筋、地形を見せます。人物、動物、道具、乗り物も、小さな敷地に置かれた概念的なボリューム模型になります。色は写真の中でいちばん明るい色相、たとえば空色、湖の青緑、若葉色、暖かな黄、コーラルオレンジ、ピーチピンクを選び、澄んだ温かな白をたっぷり合わせます。ごく簡潔な見出しと小さな注記を台座の縁や軸測の方向に沿って並べ、建築ポートフォリオの注釈のように見せます。",
-    "traits": ["平らな敷地台座", "軸測ボリューム", "図解模型", "明るい色", "広い余白"],
+    "traits": ["平らな台座", "アイソメトリックなボリューム", "図解モデル", "明るい色使い", "広い余白"],
     "good": [
       "建物、街区、庭園：一軒の家、広場、中庭、川岸の一角",
       "空間の関係がはっきりした場面：校庭、桟橋、階段、橋",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "밝은 대지 받침 축측 모형",
-    "tagline": "사진의 주인공을 평평한 대지 받침에서 솟아오른 밝은 색의 축측 블록 모형으로 만듭니다.",
+    "name": "두툼한 사각 블록 · 아이소메트릭 · 미니 오르골",
+    "old_name": "밝은 대지 받침 축측 모형",
+    "open": "방과 전차, 바닷가 풀밭 언덕 아래에는 모두 비스듬한 사각 받침대가 깔려 있어요. 받침대는 따뜻한 흰색 바탕 위에 떠 있고, 둘레에는 짧은 영어 문구가 놓여 있어요.",
+    "points": [
+      {
+        "title": "작아져도 알아볼 수 있어요",
+        "text": "전차에 앉은 그림에서는 빨강과 검정 체크무늬 목도리가 작아도 무늬가 또렷해요. 가까이 잡은 장면을 작은 전차 좌석 칸으로 확장해 그렸어요. 목도리 무늬와 창밖을 옆으로 바라보는 자세를 살려서, 시점을 바꿔도 같은 사람인 걸 알아볼 수 있어요.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "잘린 가장자리 밖에 뜬 태양",
+        "text": "'Still Here'가 적힌 바닷가 풀밭 언덕 그림에서는 두툼한 베이지색 옆면이 풀밭 언덕과 만을 네모난 블록으로 잘라 보여 줘요. 주황빛 태양은 단면 밖에 둥실 떠 있어요. 금빛 반사가 바다의 단면을 따라 번져서, 떠 있는 태양과 바다를 딱 이어 줘요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "프롬프트에 '평면 받침대'라고 적으면 먼저 잘라낸 땅 조각을 만들 수 있어요. 그 위로 집과 사람이 솟아나면 가장자리가 깔끔해져요. 여기에 아이소메트릭 투영을 더하면 이런 모형을 만들 수 있어요.",
+    "trick_prompt": "3D 아이소메트릭 미니어처 도해, 먼저 경계가 분명하게 잘린 평면 받침대를 만들고 그 위로 주인공과 적은 양의 주변 환경이 솟아나게 하기, 넓고 깨끗한 따뜻한 흰색 여백, 가장자리를 따라 간결한 제목과 짧은 문구 배치.",
+    "when": "방 구석, 전차 좌석, 산과 바다가 보이는 풀밭 언덕처럼 사람과 주변 환경이 조금 떨어져 보이는 사진에 잘 어울려요. 이런 장면은 블록 모양으로 잘라 담으면 보기 좋아요.",
+    "tagline": "사진 속 대상을 평면 받침대에서 솟아나는 밝은 아이소메트릭 블록 모형으로 표현해요.",
     "look": "먼저 평평한 대지 받침을 잘라 냅니다. 정사각형, 직사각형, 불규칙한 조각, 단면 중 하나입니다. 그 위로 주인공과 꼭 필요한 주변만 솟아오릅니다. 주인공은 블록으로 단순화되어 원근 축소가 없는 균형 잡힌 축측 시점으로 부피, 층위, 동선, 지형을 보여 주고, 사람, 동물, 물건, 탈것도 작은 대지 위에 놓인 개념적 부피 모형이 됩니다. 색은 사진에서 가장 밝은 색상, 예를 들어 하늘색, 호수 청록, 연두, 따뜻한 노랑, 코랄 오렌지, 복숭아 분홍을 골라 맑고 따뜻한 흰색과 넉넉히 맞춥니다. 아주 간결한 제목과 작은 주석은 받침 가장자리나 축측 방향을 따라 놓여 건축 포트폴리오의 표기처럼 보입니다.",
-    "traits": ["평평한 대지 받침", "축측 매스", "도해 모형", "밝은 색", "넓은 여백"],
+    "traits": ["평면 받침대", "아이소메트릭 매스", "다이어그램 모형", "밝은 색감", "넓은 여백"],
     "good": [
       "건물, 블록, 정원: 집 한 채, 광장, 안뜰, 강변 한 구간",
       "공간 관계가 분명한 장면: 운동장, 부두, 계단, 다리",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "نموذج محوري مشرق على قاعدة موقع",
-    "tagline": "يحوّل عنصر الصورة إلى نموذج كتلي محوري زاهي الألوان ينمو من قاعدة موقع مسطحة.",
+    "name": "كتلة مربعة سميكة · إسقاط متساوي القياس · صندوق موسيقي مصغّر",
+    "old_name": "نموذج محوري مشرق على قاعدة موقع",
+    "open": "غرفة، وعربة قطار، ومنحدر عشبي عند البحر؛ لكل واحد منها قاعدة مربعة مائلة. تطفو القواعد على خلفية بيضاء دافئة، وتنتظم عبارات إنجليزية قصيرة حولها.",
+    "points": [
+      {
+        "title": "يبقى معروفاً حتى وهو نموذج",
+        "text": "في مشهد القطار، يبدو وشاح الشخص ذو المربعات الحمراء والسوداء صغيراً جداً، لكن مربعاته مرسومة بوضوح. تحوّل المشهد القريب إلى مقطع صغير من مقعد عربة القطار. بقي نقش الوشاح ووضعية الشخص وهو ينظر من النافذة، لذلك ظلّ الشخص معروفاً حتى بعد تغيير زاوية الرؤية.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "الشمس تطفو خارج الحافة",
+        "text": "في مشهد المنحدر العشبي عند البحر، الذي يحمل عبارة «Still Here»، تقطع الحافة السميكة بلون البيج المنحدر والخليج في كتلة مربعة. وتطفو الشمس ذات اللون البرتقالي المصفر خارج الحافة. يمتد انعكاسها الذهبي على امتداد القطع في سطح البحر، رابطاً الشمس المعلّقة بالبحر.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "يذكر الموجّه «قاعدة مسطّحة» لتحديد مساحة المقطع أولاً. تنبثق البيوت والشخص من أعلاها، فتبدو الحواف حادّة وواضحة. ومع الإسقاط متساوي القياس، تصنع هذه الإضافة نموذجاً مقطوعاً.",
+    "trick_prompt": "رسم توضيحي مصغّر ثلاثي الأبعاد بإسقاط متساوي القياس؛ أنشئ أولاً قاعدة مسطّحة مقصوصة بوضوح، واجعل العناصر الرئيسية وقليلاً من البيئة تنبثق من أعلاها؛ اترك مساحة واسعة ونظيفة بلون أبيض دافئ، ورتّب عنواناً مقتضباً وعبارات قصيرة حول الحواف.",
+    "when": "صور زوايا الغرف، ومقاعد عربات القطار، أو المنحدرات العشبية عند الجبال والبحر: تبدو أجمل حين تفصل مسافة بسيطة بين الشخص وما حوله ويُدرج الاثنان داخل كتلة.",
+    "tagline": "يحوّل عنصر الصورة إلى نموذج كتلي بإسقاط متساوي القياس، بألوان زاهية، كأنه ينمو من قاعدة موقع مسطّحة.",
     "look": "تُقتطع أولاً قاعدة موقع مسطحة، مربعة أو مستطيلة أو شريحة غير منتظمة أو مقطع، ثم ينمو منها العنصر وقليل من محيطه الضروري. يُبسَّط العنصر إلى كتل ويُعرض بمنظور محوري متوازن يكشف الحجم والمستويات والمسارات والتضاريس، من دون تصغير المنظور الخطي؛ ويصبح الناس والحيوانات والأدوات والمركبات أيضاً نماذج حجمية مفاهيمية فوق موقع مصغر. الألوان أزهى ما في الصورة من درجات، مثل الأزرق السماوي وفيروزي البحيرة والأخضر الغض والأصفر الدافئ والبرتقالي المرجاني والوردي الخوخي، مع مساحات كثيرة من الأبيض الدافئ النقي. تمتد عناوين موجزة جداً وملاحظات صغيرة على حافة القاعدة أو على المحاور، كتسميات ملف أعمال معماري.",
-    "traits": ["قاعدة موقع مسطحة", "كتل محورية", "نموذج توضيحي", "ألوان زاهية", "فراغ واسع"],
+    "traits": ["قاعدة موقع مسطّحة", "كتل بإسقاط متساوي القياس", "نموذج توضيحي", "ألوان زاهية", "مساحات بيضاء واسعة"],
     "good": [
       "المباني والأحياء والحدائق: بيت، ساحة، فناء، جزء من ضفة نهر",
       "مشاهد ذات علاقات مكانية واضحة: ملعب، رصيف بحري، درج، جسر",
